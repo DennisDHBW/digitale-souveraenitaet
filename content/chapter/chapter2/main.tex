@@ -132,11 +132,9 @@ geschlossen. Dabei versprach das Unternehmen, die Cloud-Dienste der
 Saugroboter noch mindestens fünf Jahre weiterzubetreiben. Schon zwei Jahre
 später kündigte Vorwerk jedoch die Abschaltung an. Als Grund nannte das
 Unternehmen gestiegene Anforderungen an die Cybersicherheit, die die alte
-Infrastruktur nicht mehr erfülle. Seitdem lassen sich die Roboter nur noch per
-Taste starten und reinigen dann die ganze Wohnung auf einmal. Gelernte Räume
+Infrastruktur nicht mehr erfülle. Laut heise lassen sich die Roboter danach nur noch per Taste starten und reinigen dann die ganze Wohnung auf einmal. Gelernte Räume
 und Sperrzonen erkennen sie voraussichtlich nicht mehr. Neben der
-Cybersicherheit nannte Vorwerk auch wirtschaftliche Gründe. Neato habe seine
-Ziele nicht erreicht, und der Konzern ziehe sich aus Bereichen zurück, die nicht
+Cybersicherheit nannte Vorwerk auch wirtschaftliche Gründe. Der Verkauf eigener Produkte in den USA habe sich nicht gelohnt, und der Konzern ziehe sich aus Bereichen zurück, die nicht
 wachsen \cite{heise:2025neato}.
 
 Genau die Funktionen, die einen Saugroboter von einem einfachen Haushaltsgerät
@@ -150,10 +148,11 @@ Der Fall zeigt zwei Dinge. Erstens war das Versprechen nicht verlässlich, denn 
 Hersteller erst auf Druck einer Behörde. Die italienische Wettbewerbsbehörde
 \acrshort{AGCM} leitete im April~2026 ein Verfahren ein. Im November erklärte
 sie Zusagen der Vorwerk-Gruppe für verbindlich. Wer seit Oktober~2020 einen
-Neato-Roboter gekauft hat, bekommt europaweit gegen Rückgabe ein neues
-Vorwerk-Gerät oder einen Gutschein über 500~Euro. Für das Modell VR7 gilt
-außerdem eine zehnjährige Garantie auf digitale Dienste einschließlich
-Sicherheitsupdates \cite{agcm:2026b}. Die Entschädigung bedeutet allerdings,
+Neato-Roboter gekauft hat, bekommt europaweit gegen Rückgabe je nach Modell einen neuen
+Vorwerk-Roboter VR7 (Modelle D8 bis D10) oder einen Gutschein über 500~Euro für
+weitere Vorwerk-Geräte (Modelle D4, D6 und D7). Für den VR7 gilt außerdem eine
+zehnjährige Garantie auf digitale Dienste einschließlich Sicherheitsupdates.
+Einen Rechtsverstoß stellte die Behörde nicht fest \cite{agcm:2026b}. Die Entschädigung bedeutet allerdings,
 auf ein Gerät desselben Konzerns umzusteigen. Das ursprüngliche Gerät bleibt
 eingeschränkt.
 
@@ -189,8 +188,8 @@ bei Belkin. Der Hersteller kündigte 2025 an, zum 31.~Januar~2026 Cloud-Dienste
 und App für die meisten Wemo-Geräte einzustellen. Darunter sind auch Geräte,
 die erst vor weniger als zwei Jahren gekauft wurden. Bereits eingerichtete
 Geräte lassen sich über eine lokale Schnittstelle, etwa in Home Assistant,
-weiter steuern. Neu einrichten lassen sie sich ohne die Hersteller-Cloud aber
-nicht \cite{schoutsen:2025}. Eine lokale Schnittstelle mildert den Verlust also,
+weiter steuern. Neu einrichten lassen sie sich ohne die Hersteller-Cloud nach Einschätzung
+von Schoutsen aber nicht \cite{schoutsen:2025}. Eine lokale Schnittstelle mildert den Verlust also,
 verhindert ihn aber nicht.
 
 \subsection{Softwarebedingte Obsoleszenz und prekäres Eigentum}\label{sec:cloud-obsoleszenz}
@@ -211,9 +210,9 @@ Dahinter steht ein neues Verständnis von Eigentum. Tusikov beschreibt den Kauf
 vernetzter Geräte als prekäre, also unsichere Form des Eigentums, denn Käufer besitzen zwar die Hardware, dürfen die Software aber nur im Rahmen einer Lizenz
 nutzen. Deren Bedingungen kann der Hersteller nach dem Kauf ändern. Über die
 Software bestimmt er damit auch über die Hardware \cite[S.~2, 11]{tusikov:2019}.
-Hoofnagle et al.\ schlagen daher vor, dass Verbraucher die Verbindung zum
-Hersteller trennen und ihr Gerät mit einem anderen Anbieter weiter nutzen
-dürfen, sobald der Support endet oder der Hersteller ausfällt
+Hoofnagle et al.\ erwägen daher, Verbrauchern zu erlauben, die Verbindung zum
+Hersteller zu trennen und ihr Gerät mit einem anderen Anbieter weiter zu
+nutzen, etwa sobald der Hersteller ausfällt
 \cite[S.~868]{hoofnagle:2019}. Tabelle~\ref{tab:cloud-faelle} fasst die Fälle
 aus diesem Kapitel zusammen.
 
@@ -260,8 +259,11 @@ aus diesem Kapitel zusammen.
 \section{Zwischenfazit}\label{sec:cloud-zwischenfazit}
 
 Die Cloud-Abhängigkeit vernetzter Haushaltsgeräte betrifft alle drei
-Dimensionen digitaler Souveränität. Die Anwendungssouveränität leidet, wenn ein Gerät nur so lange funktioniert, wie es den Anbieter gibt, die Entscheidungssouveränität, wenn Hersteller Funktionen nach dem Kauf sperren oder kostenpflichtig machen, und die Datensouveränität, wenn Wohnungskarten nur
-beim Hersteller liegen. Die Fälle bestätigen die These, denn lokale Funktionen wären
+Dimensionen digitaler Souveränität. Die Anwendungssouveränität leidet, wenn ein Gerät nur so lange funktioniert,
+wie es den Anbieter gibt. Die Entscheidungssouveränität leidet, wenn Hersteller
+Funktionen nach dem Kauf sperren oder kostenpflichtig machen. Die
+Datensouveränität ist betroffen, wenn Wohnungskarten nur beim Hersteller
+liegen. Die Fälle bestätigen die These, denn lokale Funktionen wären
 technisch möglich, fehlen aber aus wirtschaftlichen Gründen oder werden
 nachträglich entfernt. Daraus folgt nicht, dass Verbraucher völlig autark sein
 müssen. Auch der Bitkom hält Autarkie weder für erreichbar noch für
