@@ -9,7 +9,7 @@ Wer heute eine Wohnung einrichtet, kommt an vernetzten Geräten kaum noch vorbei
 Der Fernseher startet Streamingdienste ohne Zusatzgerät, der Saugroboter reinigt
 nach Zeitplan und kartiert dabei die Wohnung, und der Lautsprecher hört auf ein
 Stichwort. Das Bundeskartellamt stellte bereits 2020 fest, dass nahezu jedes neu
-verkaufte Fernsehgerät ein Smart-TV ist. % TODO-BELEG: Bundeskartellamt (2020), Pressemitteilung
+verkaufte Fernsehgerät ein Smart-TV ist \cite{bkarta:2020pm}.
 Das Versprechen an die Verbraucher heißt Bequemlichkeit: Die Geräte steuern sich
 scheinbar von selbst, lernen Vorlieben und optimieren ihre Arbeit.
 
@@ -47,12 +47,18 @@ ist eine reine Literaturarbeit (Stand: Dezember 2026).
 
 \section{Grundlagen: Digitale Souveränität im vernetzten Heim}\label{sec:werkzeugkasten}
 
-Digitale Souveränität bezeichnet hier die Fähigkeit, digitale Technologien
-selbstbestimmt, sicher und reflektiert zu nutzen und zu verstehen, von welchen
-Plattformen, Apps und Cloud-Diensten man abhängig ist. % TODO-BELEG: Vorlesung (Auch, 2026); ternes:2022
+Digitale Souveränität bezeichnet die Summe aller Fähigkeiten und Möglichkeiten
+von Individuen und Institutionen, ihre Rollen in der digitalen Welt
+selbstständig, selbstbestimmt und sicher auszuüben \cite{goldacker:2017}. Für
+Verbraucher bedeutet das vor allem Handlungsfähigkeit und Entscheidungsfreiheit
+in der digitalen Welt \cite[S.~3]{noauthor_digitale_2017}. Dazu gehört auch,
+Abhängigkeiten von Plattformen, Apps und Cloud-Diensten zu erkennen und den
+Anbieter wechseln zu können, ohne in einem Lock-in festzusitzen
+\cite[S.~4\,f.]{noauthor_digitale_2017}.
 Sie lässt sich auf drei Ebenen betrachten: der Einzelperson, den Unternehmen und
-dem Staat bzw. supranationalen Institutionen wie der EU. Nach Ternès ist sie nur
-im Zusammenspiel aller drei Ebenen erreichbar. % TODO-BELEG: ternes:2022
+dem Staat bzw. supranationalen Institutionen wie der EU
+\cite[S.~15]{pohle:2020kas}. Nach Ternès ist sie nur im Zusammenspiel aller
+drei Ebenen erreichbar \cite{ternes:2022}.
 Diese Arbeit stellt die \emph{individuelle Ebene} in den Mittelpunkt, weil
 Privatpersonen im Smart Home unmittelbar mit den Entscheidungen der Hersteller
 konfrontiert sind. Unternehmen und Staat kommen dort ins Spiel, wo sie den
@@ -60,17 +66,18 @@ Handlungsspielraum bestimmen: die Unternehmen durch ihre Produkt- und
 Geschäftsmodellentscheidungen, der Staat durch Regulierung (Kapitel~4).
 
 Für die individuelle Ebene dienen drei Dimensionen als Maßstab
-(Tabelle~\ref{tab:dimensionen}). Der Sachverständigenrat für Verbraucherfragen
-(\acrshort{SVRV}) nennt für die Entscheidungssouveränität vier Anforderungen:
-Wahlfreiheit, Selbstbestimmung, Selbstkontrolle und Sicherheit.
-% TODO-BELEG: noauthor_digitale_2017 (SVRV); Vorlesung
+(Tabelle~\ref{tab:dimensionen}). Für die Entscheidungssouveränität werden dabei
+die vier Anforderungen herangezogen, die der \gls{SVRV} als Leitlinien
+digitaler Souveränität formuliert hat: Wahlfreiheit, Selbstbestimmung,
+Selbstkontrolle und Sicherheit \cite[S.~4\,f.]{noauthor_digitale_2017}.
 
-Souveränität ist dabei nicht mit Autarkie gleichzusetzen. Nach Ternès liegt sie
-auf einer Achse zwischen Fremdbestimmung und Autarkie
-(Abbildung~\ref{fig:spannungsfeld}). Souverän ist, wer Risiken kennt, Partner
+Souveränität ist dabei nicht mit Autarkie gleichzusetzen. Sie gilt als
+Mittelweg zwischen Fremdbestimmung und Autarkie und grenzt sich von beiden ab
+(Abbildung~\ref{fig:spannungsfeld}) \cite[S.~8]{pohle:2020kas}; vgl. auch
+\cite{ternes:2022}. Souverän ist, wer Risiken kennt, Partner
 einschätzen und im Zweifel wechseln kann; Nutzer müssen nicht alles selbst
-bauen, aber verstehen, was geschieht, und mitentscheiden können.
-% TODO-BELEG: ternes:2022; Vorlesungsfolie „Digitale Souveränität im Vergleich“
+bauen, aber verstehen, was geschieht, und mitentscheiden können
+\cite[S.~4\,f.]{noauthor_digitale_2017}.
 
 \begin{table}[!htbp]
   \centering
@@ -101,7 +108,8 @@ bauen, aber verstehen, was geschieht, und mitentscheiden können.
   \end{tabularx}
   \par\smallskip
   \raggedright\scriptsize
-  Quelle: Eigene Darstellung nach der Vorlesung Digitale Souveränität.
+  Quelle: Eigene Darstellung in Anlehnung an \cite{hummel:2021},
+  \cite{noauthor_digitale_2017} und \cite[S.~17]{pohle:2020kas}.
 \end{table}
 
 \begin{figure}[!htbp]
@@ -127,7 +135,7 @@ bauen, aber verstehen, was geschieht, und mitentscheiden können.
   \label{fig:spannungsfeld}
   \par\smallskip
   \raggedright\scriptsize
-  Quelle: Eigene Darstellung nach Ternès.% TODO-BELEG: ternes:2022
+  Quelle: Eigene Darstellung nach \cite[S.~8]{pohle:2020kas} und \cite{ternes:2022}.
 \end{figure}
 
 \section{Datensouveränität und Privatsphäre im Wohnzimmer}\label{sec:wohnzimmer}
@@ -135,29 +143,31 @@ bauen, aber verstehen, was geschieht, und mitentscheiden können.
 \subsection{Anspruch und Praxis}
 
 Das Wohnzimmer ist rechtlich besonders geschützt: Art.~13 des Grundgesetzes
-schützt die Wohnung, und das Recht auf informationelle Selbstbestimmung sichert
-die Entscheidung darüber, wer welche persönlichen Daten erhält.
-% TODO-BELEG: BVerfG (Volkszählungsurteil)
-Die Datenschutz-Grundverordnung (\acrshort{DSGVO}) verlangt von Herstellern
-Datenminimierung (Art.~5 Abs.~1 lit.~c) sowie datenschutzfreundliche
-Technikgestaltung und Voreinstellungen, bekannt als \emph{Privacy by Design} und
-\emph{Privacy by Default} (Art.~25). Der Smart-TV zeigt, wie weit die Praxis
+erklärt die Wohnung für unverletzlich, und das aus dem allgemeinen
+Persönlichkeitsrecht abgeleitete Recht auf informationelle Selbstbestimmung
+sichert die Befugnis, selbst über Preisgabe und Verwendung persönlicher Daten zu
+entscheiden \cite{bverfg:1983}.
+Die \gls{DSGVO} verlangt von den
+Verantwortlichen, bei Smart-TVs in der Regel den Herstellern selbst, soweit sie
+Nutzungsdaten verarbeiten, Datenminimierung (Art.~5 Abs.~1 lit.~c) sowie
+datenschutzfreundliche Technikgestaltung und Voreinstellungen, bekannt als
+\emph{Privacy by Design} und \emph{Privacy by Default} (Art.~25)
+\cite{dsgvo:2016}. Der Smart-TV zeigt, wie weit die Praxis
 davon entfernt sein kann: Er steht im Zentrum des Wohnraums, ist dauerhaft online
 und hat oft eine Sprachfernbedienung mit Mikrofon. Zugleich verdienen Hersteller
-nicht nur am Verkauf, sondern auch an Werbung und der Auswertung von
-Nutzungsdaten (Abschnitt~\ref{sec:datenverwertung}), sodass der Anreiz, möglichst
-viel über das Sehverhalten zu erfahren, eingebaut ist.
-% TODO-BELEG: Geschäftsmodell Smart-TV-Plattformen
+an der Hardware selbst immer weniger und erzielen zusätzliche Einnahmen über
+Werbung und die Auswertung von Nutzungsdaten (Abschnitt~\ref{sec:datenverwertung}),
+sodass der Anreiz, möglichst viel über das Sehverhalten zu erfahren, eingebaut
+ist \cite{hahn:2026,heise:2025acr}.
 
 \subsection{Welche Daten Smart-TVs sammeln}\label{sec:daten-smarttv}
 
-Das Bundeskartellamt stellte fest, dass Hersteller über vielfältige technische
-Möglichkeiten verfügen, über Smart-TVs das Verhalten der Verbraucher
-nachzuvollziehen. Wie weit sie davon Gebrauch machen, unterscheidet sich je nach
-Unternehmen. % TODO-BELEG: Bundeskartellamt (2020), Abschlussbericht
+Nach dem Bundeskartellamt können Smart-TVs auf vielfältige Weise personenbezogene
+Daten erheben, etwa zum Fernseh-, Surf- und Klickverhalten, zur App-Nutzung sowie
+biometrische Daten wie die Stimme. Wie weit die Unternehmen davon Gebrauch
+machen, unterscheidet sich \cite{bkarta:2020pm}.
 Tabelle~\ref{tab:daten} ordnet die Daten in fünf Kategorien. Die Systematik ist
 eine eigene Zusammenfassung ohne Anspruch auf Vollständigkeit.
-% PRÜFEN: Kategorien und Beispiele gegen den Abschlussbericht des Bundeskartellamts abgleichen.
 
 \begin{table}[!htbp]
   \centering
@@ -173,17 +183,17 @@ eine eigene Zusammenfassung ohne Anspruch auf Vollständigkeit.
     \textbf{Kategorie} & \textbf{Beispiele} & \textbf{Typische Verwendung} \\
     \midrule
     Sehverhalten
-      & gesehene Sendungen und Streaming-Inhalte, auch von HDMI-Zuspielern
+      & gesehene Sendungen und Streaming-Inhalte, per Inhaltserkennung auch von HDMI-Zuspielern
       & Reichweitenmessung, Profilbildung, Werbung \\
     Bedienung und App-Nutzung
-      & genutzte Apps, Suchanfragen, Menünavigation
+      & genutzte Apps, Suchanfragen, Surf- und Klickverhalten
       & Empfehlungen, Nutzungsanalyse, Werbung \\
     Sprachdaten
-      & Befehle über die Sprachfernbedienung
-      & Spracherkennung, teils auch Werbung \\
-    Kennungen und Standort
-      & IP-Adresse, Gerätekennung, Standortdaten
-      & Zuordnung zu Haushalt, Verknüpfung \\
+      & Befehle über die Sprachfernbedienung (biometrisches Merkmal Stimme)
+      & Spracherkennung \\
+    Kennungen
+      & IP-Adresse, Geräte- und Werbe-ID
+      & Zuordnung zum Haushalt, Verknüpfung \\
     Verknüpfte Profildaten
       & Herstellerkonto, Daten aus weiteren Diensten
       & detailliertere Profile \\
@@ -191,30 +201,46 @@ eine eigene Zusammenfassung ohne Anspruch auf Vollständigkeit.
   \end{tabularx}
   \par\smallskip
   \raggedright\scriptsize
-  Quelle: Eigene Systematisierung nach den im Text genannten Quellen.
+  Quelle: Eigene Systematisierung nach \cite{bkarta:2020pm,anselmi:2024,varmarken:2020}.
 \end{table}
 
-Beteiligt sind nicht nur die Hersteller, sondern auch Lieferanten des
-TV-Betriebssystems und Anbieter vorinstallierter Apps. % TODO-BELEG: Fachpresse/Verbraucherzentrale
-Zusammen ermöglichen die Datenarten nach dem Kartellamt immer detailliertere
-Profile. Die Erhebung intimer Nutzungsdaten und ihre Verwendung für Werbung
-lässt sich meist durch Einstellungen am Gerät verhindern, sofern Nutzer diese
-Möglichkeit kennen und finden (Abschnitt~\ref{sec:einwilligung}).
-% TODO-BELEG: Bundeskartellamt (2020), Pressemitteilung
+Beteiligt sind nicht nur die Hersteller: Die automatische Inhaltserkennung
+betreibt die TV-Plattform selbst (Abschnitt~\ref{sec:acr}) \cite{anselmi:2024}, und Apps binden eigene Werbe- und
+Tracking-Dienste ein, die die Werbe-ID teils zusammen mit festen Kennungen
+übertragen und so den Widerspruch gegen personalisierte Werbung unterlaufen
+\cite{varmarken:2020}. Durch die Verknüpfung der Daten werden nach dem
+Bundeskartellamt immer detailliertere Profile möglich \cite{bkarta:2020bericht}.
+Die Erhebung von Nutzungsdaten und ihre Verwendung für personalisierte Werbung
+lässt sich meist durch Einstellungen am Gerät verhindern \cite{bkarta:2020pm},
+sofern Nutzer diese Möglichkeit kennen und finden
+(Abschnitt~\ref{sec:einwilligung}). Dass die Schalter wirken, ist allerdings
+nicht garantiert: Eine 2026 vorgestellte Messstudie an zwölf Fernsehern auf dem
+US-Markt beobachtete bei Samsung (Tizen) und Vizio auch nach dem Opt-out noch
+Datenverkehr, der auf eine fortlaufende Inhaltserkennung hindeutet
+\cite{mammadov:2027}.
 
 \subsection{Funktionsweise von Automatic Content Recognition}\label{sec:acr}
 
-Besonders weitreichend ist die \emph{Automatic Content Recognition}
-(\acrshort{ACR}). Dabei werden Bild- und gegebenenfalls Tonsignale des laufenden
+Besonders weitreichend ist die \gls{ACR}. Dabei werden Bild- und gegebenenfalls Tonsignale des laufenden
 Programms in kurzen Abständen in digitale Fingerabdrücke umgerechnet und mit
 einer Referenzdatenbank abgeglichen (Abbildung~\ref{fig:acr}). Weil das Verfahren
 am Bildschirmsignal ansetzt und nicht an einer einzelnen App, kann es auch Inhalte
 erfassen, die per HDMI von Spielkonsolen oder Mediaplayern kommen. Eine 2024
-vom University College London vorgestellte Untersuchung zeigte das bei Smart-TVs
-von Samsung und LG. % TODO-BELEG: UCL (2024); Testländer prüfen (Übertragbarkeit auf Deutschland)
+vorgestellte Untersuchung des University College London, der University of
+California, Davis, und der Universidad Carlos III de Madrid wies das an je einem
+Smart-TV von Samsung und LG in Großbritannien und den USA nach; ein Opt-out in
+den Einstellungen unterband dort den \gls{ACR}-Datenverkehr
+\cite{anselmi:2024,mantel:2024}. Ob sich die Ergebnisse auf in Deutschland
+verkaufte Geräte übertragen lassen, ist offen, zumal die Autoren schon zwischen
+Großbritannien und den USA Unterschiede feststellten.
 Der Vorgang ist für Nutzer nicht sichtbar, und der Hinweis auf pseudonymisierte
-Verarbeitung beruhigt nur begrenzt: Mit weiteren Personalisierungsdaten
-verknüpft, bleibt sie ein Eingriff in die Datensouveränität. % TODO-BELEG: Vorlesung
+Verarbeitung beruhigt nur begrenzt: Pseudonymisierte Daten bleiben
+personenbezogen (Erwägungsgrund~26 \gls{DSGVO}) \cite{dsgvo:2016}, und wie
+leicht sich Personen über Merkmalskombinationen re-identifizieren lassen, zeigt
+eine Modellstudie: Schon 15 demografische Merkmale genügen, um 99,98~\% der
+US-Bevölkerung in einem Datensatz korrekt zuzuordnen \cite{rocher:2019}. Mit
+weiteren Personalisierungsdaten verknüpft, bleibt die Verarbeitung daher ein
+Eingriff in die Datensouveränität.
 
 \begin{figure}[!htbp]
   \centering
@@ -236,31 +262,35 @@ verknüpft, bleibt sie ein Eingriff in die Datensouveränität. % TODO-BELEG: Vo
   \label{fig:acr}
   \par\smallskip
   \raggedright\scriptsize
-  Quelle: Eigene Darstellung.
+  Quelle: Eigene Darstellung nach \cite{anselmi:2024}.
 \end{figure}
 
 \subsection{Verwertung der Nutzungsdaten}\label{sec:datenverwertung}
 
 Die gesammelten Daten sind für Hersteller und Partner Rohmaterial für
-Geschäftsmodelle. Nach dem Bundeskartellamt nutzen die Empfänger die Daten
-geschäftlich, meist ohne die Verbraucher vorab ordnungsgemäß zu informieren.
-% TODO-BELEG: Bundeskartellamt (2020), Pressemitteilung (Wortlaut prüfen)
+Geschäftsmodelle. Nach dem Präsidenten des Bundeskartellamts nutzen die
+Datenempfänger sie meist, ohne die Verbraucher vorab ausreichend zu informieren
+\cite{bkarta:2020pm}.
 Drei Verwertungswege lassen sich unterscheiden:
 \begin{itemize}[nosep]
   \item \textbf{Personalisierte Werbung:} Aus Sehverhalten und Nutzungsdaten
     lassen sich Zielgruppen bilden, die Werbung gezielt auf dem Fernseher oder
-    anderswo erhalten. Fachmedien berichten, dass Plattformen im Smart-TV-Markt
-    zunehmend mit gezielter Werbung verdienen. % TODO-BELEG: heise (2024)
+    anderswo erhalten. Fachmedien berichten, dass Smart-TV-Plattformen wie Roku,
+    Vizio oder Samsung ihr Geld zunehmend mit gezielter Werbung verdienen
+    \cite{heise:2025acr}.
   \item \textbf{Reichweitenmessung und Marktforschung:} Die erkannten Inhalte
-    zeigen, welche Sendungen und Spots wie viele Haushalte erreichen.
-    % TODO-BELEG: Beschreibung ACR-Reichweitenmessung
+    zeigen, welche Sendungen und Spots in welchen Haushalten laufen; daraus
+    entstehen Zielgruppensegmente und Reichweitenauswertungen
+    \cite{anselmi:2024}.
   \item \textbf{Weitergabe an Dritte:} Daten können an Werbenetzwerke und weitere
-    Partner fließen, die sie zu Profilen zusammenführen (Abschnitt~\ref{sec:empirie}).
-    Wie weit das reicht, ist für Nutzer kaum nachvollziehbar.
-    % PRÜFEN: Aussage nur mit belastbarer Quelle für den deutschen Markt behalten.
+    Partner fließen; Messstudien belegen solche Datenflüsse technisch
+    (Abschnitt~\ref{sec:empirie}). Für Nutzer bleibt nach dem Bundeskartellamt
+    jedoch unklar, an wen ihre Daten weitergegeben und wie lange sie gespeichert
+    werden \cite{bkarta:2020pm}.
 \end{itemize}
 Damit wird der Fernseher zur dauerhaften Einnahmequelle: Das Gerät wird einmal
-verkauft, die Verwertung läuft über die gesamte Nutzungsdauer weiter. Diesen
+verkauft, die Verwertung läuft über die gesamte Nutzungsdauer weiter
+\cite{hahn:2026}. Diesen
 Gedanken greift Abschnitt~\ref{sec:cloud-haas} mit Hardware as a Service wieder
 auf. Für die Entscheidungssouveränität heißt das: Nutzer haben diese Gegenleistung
 nicht ausgehandelt, sondern liefern zusätzlich zum Kaufpreis Daten, ohne Wert und
@@ -269,61 +299,82 @@ Verwertungsweg zu kennen.
 \subsection{Empirische Belege}\label{sec:empirie}
 
 Die Sektoruntersuchung des Bundeskartellamts zu Smart-TVs (eingeleitet Dezember
-2017, Abschlussbericht Juli 2020) betraf rund 20 Anbieter. Deren
-Datenschutzbestimmungen wiesen nahezu durchgehend schwerwiegende
-Transparenzmängel auf, was nach Einschätzung der Behörde gegen Vorgaben der
-\acrshort{DSGVO} verstößt. % TODO-BELEG: Bundeskartellamt (2020), Abschlussbericht
-% PRÜFEN: Wortlaut zu „Verstößen“ im Abschlussbericht gegenprüfen; die Durchsetzung der DSGVO im Einzelfall liegt bei den Datenschutzaufsichtsbehörden.
+2017, Abschlussbericht Juli 2020) betraf rund 20 Anbieter, die in Deutschland
+Smart-TVs unter eigener Marke verkaufen. Deren Datenschutzbestimmungen wiesen
+fast durchgehend schwerwiegende Transparenzmängel auf, was nach Auffassung der
+Behörde gegen Vorgaben der \gls{DSGVO} verstößt
+\cite{bkarta:2020pm,bkarta:2020bericht}. Verbindlich feststellen oder ahnden
+kann das Bundeskartellamt solche Verstöße allerdings nicht: Im Verbraucherschutz
+darf es nur untersuchen und keine Verfügungen erlassen \cite{bkarta:2020pm}; die
+Durchsetzung der \gls{DSGVO} liegt bei den Datenschutzaufsichtsbehörden
+\cite{dsgvo:2016}.
 
 Die Messstudie von Ren, Dubois et al.\ liefert die technische Außensicht: Von 81
-untersuchten Consumer-IoT-Geräten in den USA und Großbritannien kontaktierten 72
-mindestens ein Ziel außerhalb des Herstellers, und bei 30 ließ sich aus dem
-Datenverkehr auf das Nutzerverhalten schließen, auch bei Verschlüsselung.
-% TODO-BELEG: Ren, Dubois et al. (2019), IMC '19; Zahlen gegen das Paper prüfen
+untersuchten Consumer-IoT-Geräten in Laboren in den USA und Großbritannien
+kontaktierten 72 mindestens ein Ziel außerhalb des Herstellers, und bei 30 ließ
+sich aus dem Datenverkehr auf Interaktionen der Nutzer schließen, auch bei
+Verschlüsselung \cite{ren:2019}.
 Die Studie lief nicht an deutschen Haushalten und behauptet nicht, dass Fernseher
 im ausgeschalteten Zustand senden. Sie zeigt ein verbreitetes Muster der
 Datenweitergabe, aber keine pauschale Totalüberwachung.
 
 \subsection{Dark Patterns und Kopplung}\label{sec:einwilligung}
 
-Rechtlich soll die Einwilligung den Ausgleich schaffen. Sie muss freiwillig,
-informiert und bestimmt erfolgen, und nach Art.~7 Abs.~4 \acrshort{DSGVO} ist zu
-berücksichtigen, ob ein Dienst von einer nicht erforderlichen Einwilligung
-abhängig gemacht wird (\emph{Kopplungsverbot}). In der Praxis lenkt die Gestaltung
-der Einrichtung die Entscheidung oft: vorausgewählte Optionen, eine hervorgehobene
-Zustimmen-Schaltfläche bei versteckter Ablehnung, lange Texte und die Kopplung an
-Kernfunktionen. So soll, wer die Sprachfernbedienung nutzen will, auch nicht erforderlichen
-Datenverarbeitungen zustimmen.
-% TODO-BELEG: Beispiele für Einwilligungsdialoge (Bundeskartellamt, Verbraucherzentrale)
-Solche Gestaltungen heißen \emph{Dark Patterns}. Eine \enquote{Einwilligung}, die
-so zustande kommt, mindert die Entscheidungssouveränität, weil die Wahl formal
-besteht, faktisch aber gelenkt wird. % TODO-BELEG: Vorlesung („Rechteabfragen kontrollieren“)
+Rechtlich soll die Einwilligung den Ausgleich schaffen. Sie muss nach Art.~4
+Nr.~11 \gls{DSGVO} freiwillig, für den bestimmten Fall, informiert und
+unmissverständlich erfolgen, und nach Art.~7 Abs.~4 ist zu berücksichtigen, ob
+ein Dienst von einer nicht erforderlichen Einwilligung abhängig gemacht wird
+(\emph{Kopplungsverbot}) \cite{dsgvo:2016}. In der Praxis fehlt oft schon die
+Grundlage einer informierten Wahl: Vor dem Kauf lassen sich die
+Datenschutzbestimmungen kaum prüfen, und bei der Ersteinrichtung akzeptieren
+Verbraucher sie regelmäßig, weil sie keine Alternative sehen
+\cite{bkarta:2020pm}. Hinzu kommt die Gestaltung der Dialoge: vorausgewählte
+Optionen, eine hervorgehobene Zustimmen-Schaltfläche bei versteckter Ablehnung
+und lange Texte. Solche Gestaltungen heißen \emph{Dark Patterns}; der
+Europäische Datenschutzausschuss beschreibt sie als irreführende
+Gestaltungsmuster, die Nutzer zu ungewollten Entscheidungen über ihre Daten
+verleiten \cite{edpb:2023}. Problematisch ist es zudem, wenn eine Kernfunktion
+wie die Sprachsteuerung nur zusammen mit nicht erforderlichen Verarbeitungen,
+etwa für Werbung, freigeschaltet wird. Eine \enquote{Einwilligung}, die so
+zustande kommt, mindert die Entscheidungssouveränität, weil die Wahl formal
+besteht, faktisch aber gelenkt wird. Wie stark die Gestaltung wirkt, zeigt eine
+Studie zu Einwilligungsbannern auf Websites: Nur 11,8~\% erfüllten
+Mindestanforderungen des EU-Rechts, und fehlte die Ablehnen-Schaltfläche auf der
+ersten Ebene, stieg die Zustimmung um 22 bis 23 Prozentpunkte
+\cite{nouwens:2020}.
 
 \subsection{Gegenbewegung: CleanYourTV}\label{sec:cleanyourtv}
 
 Aus der Unzufriedenheit mit Werbung und vorinstallierten Diensten ist eine
 nutzergetriebene Gegenbewegung entstanden. Das Open-Source-Projekt CleanYourTV
-richtet sich vor allem an Fernseher mit Android TV oder Google TV. Nutzer
-aktivieren die Entwickleroptionen und verbinden den Fernseher per Android Debug
-Bridge (\acrshort{ADB}) mit einem Rechner; anschließend werden vorinstallierte
-Werbe- und Tracking-Komponenten ohne Root-Rechte deaktiviert und die gesponserte
-Startseite ersetzt. Neuere Varianten lassen einen Assistenten auf Basis
-künstlicher Intelligenz diese Schritte ausführen (Abschnitt~\ref{sec:lokal-ki}).
-% TODO-BELEG: CleanYourTV-Projektseite; koebler:2026; Funktionsstand prüfen
+(seit Oktober 2026) richtet sich an Fernseher mit Android TV oder Google TV.
+Nutzer aktivieren die Entwickleroptionen und das Debugging über die \gls{ADB};
+anschließend führt ein KI-Programmierassistent wie
+Claude Code die Skripte des Projekts über das Heimnetz aus
+(Abschnitt~\ref{sec:lokal-ki}). Er sichert den Ausgangszustand, deaktiviert ohne
+Root-Rechte Telemetrie, Werbedienste und vorinstallierte Apps und ersetzt die
+werbefinanzierte Startseite durch einen schlichten Launcher. Deinstalliert wird
+nichts, sodass sich der Ausgangszustand wiederherstellen lässt; eine Anleitung
+ohne Assistenten gibt es ebenfalls \cite{cleanyourtv:2026,perez:2026,koebler:2026}.
 Das Projekt zeigt, dass Nutzer auch ohne Hilfe des Herstellers Kontrolle
-zurückgewinnen können. Die Grenzen sind deutlich: Es funktioniert im Wesentlichen
-nur bei Android-basierten Systemen, Fernseher mit Tizen oder webOS bleiben außen
-vor, und ob \acrshort{ACR}-Datenflüsse unterbunden werden, ist im Einzelfall zu
-prüfen. Hinzu kommen ein Garantierisiko und die Eigenverantwortung für die Sicherheit.
-% PRÜFEN: Eigenschaften von CleanYourTV gegen die Projektdokumentation prüfen.
+zurückgewinnen können. Die Grenzen sind deutlich: Fernseher mit Tizen (Samsung)
+oder webOS (LG) bieten keinen \gls{ADB}-Zugang, für sie verweist das Projekt
+nur auf die Tracking-Einstellungen im Menü. \gls{ACR}-Komponenten spürt ein
+Prüfskript zwar auf, eine vollständige Unterbindung verspricht das Projekt aber
+nicht. Hinzu kommen Risiken: Falsch deaktivierte Pakete können Funktionen bis hin
+zu Bootschleifen stören, Firmware-Updates können Änderungen rückgängig machen,
+ein offen gelassener \gls{ADB}-Zugang ist eine Sicherheitslücke im Heimnetz,
+und Garantie oder Herstellersupport können betroffen sein
+\cite{cleanyourtv:2026,newman:2026}.
 
 \section{Zwischenfazit}\label{sec:datenschutz-zwischenfazit}
 
 Dieses Kapitel hat gezeigt, welche Daten Smart-TVs sammeln
 (Abschnitt~\ref{sec:daten-smarttv}) und wie Hersteller und Partner diese
 Nutzungsdaten verwerten (Abschnitt~\ref{sec:datenverwertung}). Im Standardzustand
-fehlt es an Transparenz, die Kontrolle ist begrenzt, und die Wahlfreiheit wird
-durch gekoppelte Einwilligungen untergraben. Die Gegenbewegung zeigt
+fehlt es an Transparenz, die Kontrolle ist begrenzt, selbst Opt-out-Schalter
+wirken nicht bei allen Geräten zuverlässig, und die Wahlfreiheit wird durch
+gekoppelte Einwilligungen untergraben. Die Gegenbewegung zeigt
 Handlungsspielräume, setzt aber technisches Wissen voraus. Zugleich bleibt ein
 Gerät vom Hersteller abhängig. Kapitel~\ref{chap:cloud} untersucht dies und greift die
 Verwertung von Nutzungsdaten wieder auf, Kapitel~\ref{chap:lokal} stellt
