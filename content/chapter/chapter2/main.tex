@@ -16,10 +16,10 @@ Rückfallebene gibt.
 \subsection{Das Gerät als Endpunkt}\label{sec:cloud-endpunkt}
 
 Hoofnagle, Kesari und Perzanowski bezeichnen vernetzte Konsumgüter als
-\enquote{tethered}, also als angebunden, weil sie nach dem Kauf dauerhaft mit dem Verkäufer verbunden und dadurch von ihm abhängig bleiben~\cite[S.~785]{hoofnagle:2019}. Möglich wird das durch eingebettete Software,
+\enquote{tethered} (angebunden), weil sie nach dem Kauf dauerhaft mit dem Verkäufer verbunden und dadurch von ihm abhängig bleiben~\cite[S.~785]{hoofnagle:2019}. Möglich wird das durch eingebettete Software,
 Sensoren und eine ständige Internetverbindung~\cite[S.~789--792]{hoofnagle:2019}.
-Die eigentliche Steuerung findet dann nicht mehr im Gerät statt, sondern auf
-den Servern des Herstellers. Das Gerät nimmt Befehle nur noch über Konto, App
+Die eigentliche Steuerung findet dann häufig nicht mehr im Gerät statt, sondern auf
+den Servern des Herstellers. Das Gerät nimmt Befehle oft nur noch über Konto, App
 und Server entgegen. Fällt diese Verbindung weg, funktioniert oft nur noch ein
 kleiner Teil.
 
@@ -34,18 +34,16 @@ Infrastruktur des Herstellers angewiesen und darauf, dass es ihn weiterhin
 gibt. Beim Saugroboter betrifft das genau die Funktionen, die ihn von einem
 einfachen Gerät unterscheiden. Er tastet die Wohnung mit LiDAR- oder
 Kamerasensoren ab und erstellt daraus eine Karte. Raumgenaue Reinigung,
-Sperrzonen und Zeitpläne laufen aber häufig über App und Herstellerkonto. Wie
-weit diese Abhängigkeit reicht, zeigt der Fall Neato in
-Abschnitt~\ref{sec:cloud-neato}. Technisch nötig ist das nicht, denn Karten und
+Sperrzonen und Zeitpläne laufen aber häufig über App und Herstellerkonto. Technisch nötig ist das nicht, denn Karten und
 Zonen könnten auch auf dem Gerät oder im Heimnetz gespeichert werden. Es
 handelt sich um eine Designentscheidung, hinter der vor allem wirtschaftliche
-Gründe stehen.
+Gründe stehen. Wie weit diese Abhängigkeit reicht, zeigt der Fall Neato in
+Abschnitt~\ref{sec:cloud-neato}.
 
 \subsection{Vendor-Lock-in durch geschlossene Schnittstellen}\label{sec:cloud-lockin}
 
-Die Bindung an die Cloud ist die Grundlage für einen Vendor-Lock-in, also die
-Bindung an einen bestimmten Anbieter. Je stärker ein Gerät an den Hersteller
-gebunden ist, desto teurer wird für Kunden ein Wechsel. Laut Hoofnagle et al.\
+Die Abhängigkeit von der Cloud ist die Grundlage für einen Vendor-Lock-in, also die
+Bindung an einen bestimmten Anbieter. Je stärker ein Gerät an den Hersteller gekoppelt ist, desto teurer wird für Kunden ein Wechsel. Laut Hoofnagle et al.\
 können Anbieter das gezielt nutzen, um Wettbewerb zu begrenzen und ihre Gewinne
 zu steigern~\cite[S.~787, 809, 839\,ff.]{hoofnagle:2019}. Auch eine Studie im
 Auftrag des Umweltbundesamts (\acrshort{UBA}) beobachtet solche
@@ -56,14 +54,12 @@ finanziell oder organisatorisch über einzelne Teile eines Produktsystems
 bestimmen. Sie entstehen meist durch Plattform- und Netzwerkeffekte und sind
 oft Monopolisten oder Oligopolisten~\cite[S.~55]{jaegererben:2023}.
 
-Wie das im Smart Home aussieht, zeigt der Garagentorhersteller Chamberlain. Er
-sperrte 2023 fremde Apps aus seinem myQ-System aus, nach eigener Aussage, um
-eine nicht autorisierte Nutzung seines Systems zu verhindern. Die
+Wie das im Smart Home aussieht, zeigt der Garagentorhersteller Chamberlain. Er sperrte 2023 fremde Apps aus seinem myQ-System aus. Nach eigener Aussage
+wollte er so eine nicht autorisierte Nutzung des Systems verhindern. Die
 Open-Source-Plattform Home Assistant musste daraufhin ihre Anbindung entfernen,
 die es seit 2017 gab. Partnerfirmen, die an Chamberlain zahlen, erhielten
-dagegen weiterhin Zugang~\cite{homeassistant:2023}. Als nicht autorisiert gilt
-hier also nicht der Zugriff von Fremden, sondern dass Besitzer ihr eigenes
-Garagentor mit einer Software ihrer Wahl steuern. Bezahlt wird damit keine neue
+dagegen weiterhin Zugang~\cite{homeassistant:2023}. Als nicht autorisiert gilt hier also nicht der Zugriff Fremder, sondern die
+Steuerung des eigenen Garagentors mit einer Software nach Wahl der Besitzer. Bezahlt wird damit keine neue
 Leistung, sondern nur die Möglichkeit, das eigene Gerät außerhalb des
 Hersteller-Ökosystems zu nutzen. Wer sein Garagentor in eine
 herstellerübergreifende Steuerung einbinden will, muss auf einen zahlenden
@@ -72,17 +68,15 @@ Partner ausweichen oder ein neues Gerät kaufen.
 Der Bitkom versteht unter digitaler Souveränität unter anderem die Fähigkeit,
 \enquote{selbstbestimmt und selbstbewusst zwischen Alternativen} zu entscheiden~\cite[S.~7]{bitkom:2015}. Überträgt man das auf Verbraucher, ist vor allem die
 Entscheidungssouveränität betroffen, denn eine echte Wahl gibt es nur noch beim
-Kauf, nicht mehr während der Nutzung. Und selbst beim Kauf ist sie
-eingeschränkt, denn niemand kann vorhersehen, ob ein Hersteller seine
+Kauf, nicht mehr während der Nutzung. Selbst beim Kauf ist sie eingeschränkt, denn niemand kann vorhersehen, ob ein Hersteller seine
 Schnittstellen später schließt.
 
 \subsection{Hardware as a Service}\label{sec:cloud-haas}
 
 Hinter dem Lock-in steckt ein Finanzierungsproblem. Das Gerät wird einmal
-verkauft, der Betrieb der Server kostet aber dauerhaft Geld. Abonnements
-versprechen den Herstellern deshalb regelmäßigere Einnahmen~\cite[S.~806]{hoofnagle:2019}. Das Gerät wird so zur Plattform für laufende
-Erlöse. Dazu gehört auch die Verwertung von Nutzungsdaten, die im vorherigen
-Kapitel beschrieben wurde. Laut Hoofnagle et al.\ verändert sich dadurch der
+verkauft, der Betrieb der Server kostet aber dauerhaft Geld. Abonnements versprechen den Herstellern deshalb stabilere Einnahmen~\cite[S.~806]{hoofnagle:2019}. Das Gerät wird so zur Plattform für laufende
+Erlöse. Dazu gehört auch die Verwertung von Nutzungsdaten, die in
+Abschnitt~\ref{sec:datenverwertung} beschrieben wurde. Laut Hoofnagle et al.\ verändert sich dadurch der
 Charakter des Geschäfts, denn was wie ein Kauf aussieht, kann zu einem
 Dienstverhältnis werden, dessen Bedingungen der Anbieter später ändert. Statt
 ein Gerät auf einen Schlag abzuschalten, können Hersteller außerdem nach und
@@ -91,9 +85,8 @@ nach Funktionen entfernen oder die Leistung verschlechtern~\cite[S.~814\,f.]{hoo
 Wie weit das gehen kann, zeigt der norwegische Hersteller Futurehome. Er hatte
 seine Smart-Home-Zentrale an rund 38\,000 Kunden verkauft und dabei versprochen,
 dass nach dem Kauf keine laufenden Kosten anfallen. Nach der Insolvenz 2025
-verlangte die Nachfolgefirma plötzlich eine Jahresgebühr. Wer nicht zahlt, kann
-die Geräte nicht mehr per App steuern und verliert Automationen und
-Energiefunktionen. Übrig bleibt nur die manuelle Bedienung. Umgesetzt wurde das
+verlangte die Nachfolgefirma plötzlich eine Jahresgebühr. Wer nicht zahlte, konnte die Geräte nicht mehr per App steuern und verlor
+Automationen und Energiefunktionen. Übrig blieb nur die manuelle Bedienung. Umgesetzt wurde das
 per Firmware-Update auf Zentralen, die die Kunden längst bezahlt hatten~\cite{schoutsen:2025}. Der Fall stützt die These dieses Kapitels besonders deutlich. Die Funktionen liefen vorher auf der Zentrale im eigenen Haushalt und
 wurden nicht aus technischen, sondern aus wirtschaftlichen Gründen gesperrt.
 Die Kunden steckten dabei in einer Zwickmühle. Wer nicht zahlte, verlor den
@@ -101,7 +94,7 @@ Nutzen der Zentrale und aller eingebundenen Geräte. Wer zahlte, war auf eine
 Firma angewiesen, deren Vorgänger sein Versprechen schon einmal nicht halten
 konnte.
 
-Abonnements sind nicht grundsätzlich schlecht. Serverkosten sind real, und
+Abonnements sind nicht grundsätzlich nachteilig. Serverkosten sind real, und
 Hoofnagle et al.\ sehen in nutzungsabhängigen Modellen sogar eine Chance für
 Käufer, die sich das vollständige Produkt nicht leisten können~\cite[S.~807]{hoofnagle:2019}. Ist ein Abo schon beim Kauf klar ausgewiesen,
 können Käufer außerdem bewusst entscheiden. Problematisch wird es erst, wenn
@@ -172,11 +165,12 @@ bei Gigaset kein Bricking vor, denn das Unternehmen wollte die Geräte nicht
 unbrauchbar machen. Für die Käufer ist das Ergebnis aber dasselbe.
 
 Dass auch große Unternehmen Geräte bewusst stilllegen, zeigte schon 2016 der
-Fall Revolv. Nest übernahm den Hersteller, stoppte den Verkauf der
+Fall Revolv. Nest, das zum Google-Mutterkonzern Alphabet gehörte, übernahm den
+Hersteller, stoppte den Verkauf der
 Smart-Home-Zentrale und machte später alle Geräte funktionsunfähig~\cite[S.~811\,f.]{hoofnagle:2019}. Weniger drastisch verlief die Abschaltung
 bei Belkin. Der Hersteller kündigte 2025 an, zum 31.~Januar~2026 Cloud-Dienste
-und App für die meisten Wemo-Geräte einzustellen. Darunter sind auch Geräte,
-die erst vor weniger als zwei Jahren gekauft wurden. Bereits eingerichtete
+und App für die meisten Wemo-Geräte einzustellen. Darunter sind auch Geräte, die zum Zeitpunkt der Ankündigung möglicherweise
+erst weniger als zwei Jahre alt waren. Bereits eingerichtete
 Geräte lassen sich über eine lokale Schnittstelle, etwa in Home Assistant,
 weiter steuern. Neu einrichten lassen sie sich ohne die Hersteller-Cloud nach Einschätzung
 von Schoutsen aber nicht~\cite{schoutsen:2025}. Eine lokale Schnittstelle mildert den Verlust also,
@@ -184,8 +178,7 @@ verhindert ihn aber nicht.
 
 \subsection{Softwarebedingte Obsoleszenz und prekäres Eigentum}\label{sec:cloud-obsoleszenz}
 
-Die UBA-Studie spricht in solchen Fällen von Softwareobsoleszenz. Gemeint sind
-Fälle, in denen Software so nachlässt, dass ein Produkt seine Aufgabe für viele
+Die UBA-Studie spricht in solchen Fällen von Softwareobsoleszenz. Gemeint sind Fälle, in denen die Qualität einer Software so weit abnimmt, dass ein Produkt seine Aufgabe für viele
 Nutzer nicht mehr richtig erfüllt~\cite[S.~13]{jaegererben:2023}. Die Ursachen
 liegen laut der Studie weniger in der Technik als in wirtschaftlichen und
 organisatorischen Bedingungen, etwa wenn der Support eingestellt wird~\cite[S.~5]{jaegererben:2023}. Cloud-Dienste behandelt sie als eigene Art der
@@ -248,7 +241,7 @@ Dimensionen digitaler Souveränität. Die Anwendungssouveränität leidet, wenn 
 wie es den Anbieter gibt. Die Entscheidungssouveränität leidet, wenn Hersteller
 Funktionen nach dem Kauf sperren oder kostenpflichtig machen. Die
 Datensouveränität ist betroffen, wenn Wohnungskarten nur beim Hersteller
-liegen. Die Fälle bestätigen die These, denn lokale Funktionen wären
+liegen. Die Fälle stützen die These, denn lokale Funktionen wären
 technisch möglich, fehlen aber aus wirtschaftlichen Gründen oder werden
 nachträglich entfernt. Daraus folgt nicht, dass Verbraucher völlig autark sein
 müssen. Auch der Bitkom hält Autarkie weder für erreichbar noch für
