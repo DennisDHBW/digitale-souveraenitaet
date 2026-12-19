@@ -110,7 +110,7 @@ arbeiten mit Zentralen verschiedener Hersteller zusammen
 \cite[Abschn.~\enquote{Z-Wave Technology Essentials}]{zwave:oj}.
 
 Für den Lock-in ist vor allem der neuere Standard Matter wichtig. Die
-Connectivity Standards Alliance (\acrshort{CSA}) entwickelt ihn als offenen
+\gls{CSA} entwickelt ihn als offenen
 und lizenzfreien Standard. Ein Matter-Netz arbeitet im Heimnetz auch ohne
 Verbindung zum Internet vollständig eigenständig \cite[S.~1, 7]{belli:2024}. Über
 die Funktion \enquote{Multi-Admin} legen Nutzer selbst fest, welche Plattformen
@@ -128,7 +128,7 @@ Gewähr, dass Matter nicht zu einem Standard wird, den wenige große Anbieter
 kontrollieren. Schon der Zugang zur jeweils entstehenden Fassung der
 Spezifikation setzt eine Mitgliedschaft für 20\,000 US-Dollar im Jahr voraus
 \cite[S.~24]{belli:2024}. Das sind genau die Gatekeeper, vor denen die
-\acrshort{UBA}-Studie warnt (vgl. Abschnitt~\ref{sec:cloud-lockin}). Matter erleichtert damit vor allem
+\gls{UBA}-Studie warnt (vgl. Abschnitt~\ref{sec:cloud-lockin}). Matter erleichtert damit vor allem
 den Wechsel zwischen großen Ökosystemen, garantiert aber keinen Weiterbetrieb
 nach dem Supportende. Für bereits gekaufte, geschlossene Geräte bleibt nur der
 Eingriff in das Gerät selbst.
@@ -166,7 +166,7 @@ nötig \cite[Abschn.~\enquote{Skills}]{valetudo:rooting}.
 Danach ändert sich der Alltag mit dem Gerät grundlegend. Die Wohnungskarte
 liegt auf dem Roboter statt beim Hersteller, und bedient wird er über eine
 Weboberfläche im Heimnetz. Raumreinigung und Sperrzonen bleiben erhalten. Über
-das Protokoll Message Queuing Telemetry Transport (\acrshort{MQTT}) lässt sich
+das Protokoll \gls{MQTT} lässt sich
 der Roboter zudem in Home Assistant einbinden, sodass er etwa startet, sobald
 alle Bewohner das Haus verlassen haben
 \cite[Abschn.~\enquote{What is Valetudo?}, \enquote{What can Valetudo do?}]{valetudo:2025}.
@@ -199,15 +199,14 @@ Wer ein anderes Gerät befreien wollte, musste es bislang selbst analysieren,
 und das war Fachleuten vorbehalten.
 
 In jüngster Zeit verschiebt sich diese Grenze. Nutzer setzen
-Programmierassistenten auf Basis künstlicher Intelligenz (\acrshort{KI}) wie
-Claude Code ein, um Geräte zu analysieren und neue Software dafür zu schreiben.
+\gls{KI} in Form von Programmierassistenten wie Claude Code ein, um Geräte zu analysieren und neue Software dafür zu schreiben.
 Ein Entwickler ließ so die App und die Bluetooth-Kommunikation seines
 Heimspeichers untersuchen und band ihn danach lokal an Home Assistant an
 \cite{singh:2026}. Andere entfernten Werbung und vorinstallierte Apps von
 Smart-TVs oder nahmen Geräte wieder in Betrieb, die ihre Hersteller aufgegeben
 hatten. Einem Nutzer genügte dafür die Modellnummer seines Fernsehers
 \cite{koebler:2026}. Dass der Ansatz trägt, zeigt auch eine Studie von
-Humphries. Mit einem \acrshort{KI}-Assistenten rekonstruierte er das
+Humphries. Mit einem \gls{KI}-Assistenten rekonstruierte er das
 verschlüsselte, nicht dokumentierte Verwaltungsprotokoll der von Apple
 aufgegebenen AirPort-Router und schätzt den Aufwand auf vier bis fünf Tage
 statt mehrerer Monate \cite[S.~1]{humphries:2026}. Die Befreiung von Geräten, bisher ein Werkzeug weniger
@@ -224,16 +223,15 @@ vorhanden ist. Daten, die allein in der Hersteller-Cloud lagen, lassen sich
 nicht zurückholen \cite[S.~4]{humphries:2026}, im Fall Neato etwa die
 Wohnungskarten (vgl. Abschnitt~\ref{sec:cloud-neato}). Zweitens ist die erzeugte Software oft unsicher. In
 einer Studie der Universität Stanford schrieben Teilnehmende mit
-\acrshort{KI}-Assistent deutlich unsichereren Code als ohne und hielten ihn
+\gls{KI}-Assistent deutlich unsichereren Code als ohne und hielten ihn
 trotzdem häufiger für sicher \cite[S.~2785]{perry:2023}. Drittens entsteht ein
 Widerspruch, denn die Assistenten sind meist Cloud-Dienste großer Anbieter.
 Wer sie nutzt, gibt Gerätedaten an einen weiteren Dienst weiter und tauscht so
 die Abhängigkeit vom Hersteller teilweise gegen eine Abhängigkeit vom
-\acrshort{KI}-Anbieter. Lokal betriebene, quelloffene Modelle vermeiden das,
-verlangen aber leistungsfähige eigene Hardware und Fachwissen. Das Bundesamt
-für Sicherheit in der Informationstechnik (\acrshort{BSI}) und die französische
-Cybersicherheitsbehörde (\acrshort{ANSSI}) betonen deshalb, dass
-\acrshort{KI}-Assistenten erfahrene Entwickler nicht ersetzen und erzeugter
+\gls{KI}-Anbieter. Lokal betriebene, quelloffene Modelle vermeiden das,
+verlangen aber leistungsfähige eigene Hardware und Fachwissen. Das \gls{BSI} und die französische
+Cybersicherheitsbehörde \gls{ANSSI} betonen deshalb, dass
+\gls{KI}-Assistenten erfahrene Entwickler nicht ersetzen und erzeugter
 Code immer geprüft werden muss \cite[S.~3, 12]{bsi:2024ki}. Genau diese
 Prüfung können Laien aber nicht leisten.
 
@@ -243,13 +241,13 @@ Für den Beispielhaushalt fällt die Bilanz gemischt aus. Er gewinnt die
 Kontrolle über Daten und Funktionen zurück, riskiert aber die Garantie
 \cite[Abschn.~\enquote{Installing Valetudo}]{valetudo:start} und im
 schlimmsten Fall einen Totalschaden, wenn beim Rooten etwas schiefgeht
-\cite[Abschn.~\enquote{Skills}]{valetudo:rooting}. \acrshort{KI}-Assistenten
+\cite[Abschn.~\enquote{Skills}]{valetudo:rooting}. \gls{KI}-Assistenten
 scheinen das nötige Fachwissen zu ersetzen, doch gerade wo es fehlt, bleiben
 ihre Fehler unsichtbar. Und für die Sicherheit ist der Haushalt nun selbst
 verantwortlich. Damit verschärft sich das Problem aus
 Abschnitt~\ref{sec:cloud-zwischenfazit}, dass Weiterbetrieb nicht dasselbe ist
 wie Sicherheit. Technisch versierte Haushalte gewinnen mit freier Software viel
-Souveränität zurück. Für die Mehrheit bleibt sie trotz \acrshort{KI} ein Risiko,
+Souveränität zurück. Für die Mehrheit bleibt sie trotz \gls{KI} ein Risiko,
 das sie kaum einschätzen kann.
 
 \section{Zwischenfazit}\label{sec:lokal-zwischenfazit}
@@ -257,14 +255,14 @@ das sie kaum einschätzen kann.
 Die These bestätigt sich. Lokale Zentralen machen nur nutzbar, was Geräte an
 Offenheit mitbringen. Offene Standards liefern diese Offenheit schon beim Kauf.
 Valetudo stellt sie für unterstützte Modelle nachträglich her, und
-\acrshort{KI}-gestützte Eigenlösungen sind nur so gut wie ihre Pflege. Technisch
+\gls{KI}-gestützte Eigenlösungen sind nur so gut wie ihre Pflege. Technisch
 lassen sich damit alle drei Anforderungen aus Kapitel~\ref{chap:cloud}
 erfüllen. Je tiefer ein Ansatz aber in bestehende Geräte eingreift, desto mehr
-Aufwand und Risiko verlagert er auf die Nutzer, und \acrshort{KI}-Assistenten
+Aufwand und Risiko verlagert er auf die Nutzer, und \gls{KI}-Assistenten
 senken nur die Einstiegshürde, nicht das Risiko. Am wirksamsten sind deshalb
 offene Standards, die Geräte schon beim Kauf mitbringen. Freie Software bleibt
 eine Notlösung für Geräte, die ohne solche Standards verkauft wurden. Auch Humphries
-sieht \acrshort{KI}-gestützte Rekonstruktion nur als Rückfallebene. Er fordert,
+sieht \gls{KI}-gestützte Rekonstruktion nur als Rückfallebene. Er fordert,
 dass Hersteller bei Supportende den lokalen Betrieb ermöglichen und die dafür
 nötigen Informationen freigeben, notfalls durch Regulierung erzwungen
 \cite[S.~5\,f.]{humphries:2026}. Für die meisten Verbraucher bleibt daher,
